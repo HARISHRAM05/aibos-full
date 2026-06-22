@@ -1,0 +1,69 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.8.0
+pydantic-settings==2.4.0
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.35
+asyncpg>=0.30.0
+alembic==1.13.2
+
+# ── Redis ──────────────────────────────────────────────────────────────────────
+redis==5.0.8
+
+# ── LLM ───────────────────────────────────────────────────────────────────────
+google-generativeai==0.8.0
+openai==1.50.0
+
+# ── HTTP ──────────────────────────────────────────────────────────────────────
+httpx==0.27.0
+
+# ── Auth ──────────────────────────────────────────────────────────────────────
+PyJWT==2.9.0
+
+# ── Vector DB ─────────────────────────────────────────────────────────────────
+qdrant-client==1.11.0
+
+# ── Memory ────────────────────────────────────────────────────────────────────
+mem0ai==0.1.0
+
+# ── Celery ────────────────────────────────────────────────────────────────────
+celery==5.4.0
+
+# ── Email (legacy SMTP — OTP) ─────────────────────────────────────────────────
+aiosmtplib==3.0.1
+
+# ── Observability ─────────────────────────────────────────────────────────────
+prometheus-fastapi-instrumentator==7.0.0
+
+# ── Utils ─────────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+python-multipart==0.0.12
+email-validator==2.2.0
+greenlet==3.1.1
+
+# ══════════════════════════════════════════════════════════════════════════════
+# Phase 2 — New packages (10 integrations)
+# ══════════════════════════════════════════════════════════════════════════════
+
+# INT-05 — SendGrid Email (actually sends outreach)
+sendgrid>=6.11.0
+
+# INT-07 — Stripe Revenue (real business finance)
+stripe>=9.0.0
+
+# INT-08 — Google Calendar (auto-book meetings)
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+google-api-python-client>=2.128.0
+pytz>=2024.1
+
+# INT-09 — Morning Briefing Scheduler
+apscheduler>=3.10.4
+
+# INT-10 — Twilio SMS (OTP + HOT lead alerts)
+twilio>=9.0.0
+
+# Phase 3 Fix 4 — Rate Limiting
+slowapi>=0.1.9
